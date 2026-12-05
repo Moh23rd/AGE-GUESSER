@@ -8,6 +8,11 @@ The camera only works on `https://` or `localhost`.
     python3 -m http.server 8000
     # open http://localhost:8000
 
+## Put it on GitHub Pages
+1. Create a repo and push these files to the root of the `main` branch.
+2. Settings → Pages → Deploy from a branch → `main` / `(root)`.
+3. Open the `https://<you>.github.io/<repo>/` link on your phone, then use *Add to Home Screen*.
+
 ## How it works
 - Face detection and age estimation use [face-api.js](https://github.com/vladmandic/face-api) (tiny face detector + age/gender net), loaded from jsDelivr on first run.
 - `sw.js` caches the app and those files, so it opens offline after the first load.
